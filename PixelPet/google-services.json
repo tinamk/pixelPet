@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "678379800095",
+    "project_id": "pixelpet-17915",
+    "storage_bucket": "pixelpet-17915.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678379800095:android:7bc0840423823946def72a",
+        "android_client_info": {
+          "package_name": "com.group11.pixelpet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaADWU3yJJbZgYvwbzJ598JZHqbeKBpgQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
